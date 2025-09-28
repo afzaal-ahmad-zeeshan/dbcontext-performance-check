@@ -1,0 +1,6 @@
+@EfCoreDbsPerformance_HostAddress = http://localhost:5011
+
+GET {{EfCoreDbsPerformance_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
